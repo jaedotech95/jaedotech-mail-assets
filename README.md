@@ -1,0 +1,1 @@
+# jaedotech-mail-assets
